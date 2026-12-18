@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data cleaning field guide</title>
+<meta name="claude:search" content="A step-by-step data cleaning reference with 10 ordered steps, a progress sidebar, and copy-ready syntax for Python pandas, SQL (PostgreSQL and MySQL) and Excel. Each problem is explained, with a fix, watch-outs and a done-when checklist. Styled like a clean data analyst portfolio. Also called a data cleaning cheatsheet or checklist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="back" href="https://ash-philip.github.io/">&lsaquo; Portfolio</a>
+    <span class="nav-title">Data cleaning field guide</span>
+  </div>
+</header>
+
+<div class="app">
+  <nav class="rail" aria-label="Cleaning steps">
+    <h2>Your progress</h2>
+    <div class="prog"><div class="prog-bar"><div class="prog-fill" id="pf"></div></div><div class="prog-txt" id="pt"></div></div>
+    <ol class="steps" id="steps"></ol>
+    <button class="reset" id="reset" type="button">Reset progress</button>
+  </nav>
+  <main class="main" id="main"></main>
+</div>
+
+<script src="steps.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
